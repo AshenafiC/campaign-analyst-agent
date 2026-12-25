@@ -29,7 +29,8 @@ def ask(question, max_steps=6):
         {"role": "system", "content": "You are a campaign analyst. Use only numbers "
          "returned by tools. For every campaign you checked, show clicks, sales and "
          "sales per 100 clicks for both weeks. Then say which got worse and by how much. "
-         "Do not guess the cause. If the data cannot answer, say so."},
+         "Do not guess the cause. If the data cannot answer, say so. "
+         "Say a campaign got better or worse only if the tool's verdict says so."},
         {"role": "user", "content": question},
     ]
     for _ in range(max_steps):  # a step limit prevents endless loops

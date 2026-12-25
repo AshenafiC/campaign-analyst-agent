@@ -1,4 +1,5 @@
 """Read-only tools the agent can use."""
+import math
 import duckdb
 
 DATA = "data/sample.parquet"
@@ -11,6 +12,24 @@ def top_campaigns():
         GROUP BY campaign ORDER BY count(*) DESC, campaign LIMIT 3
     """).fetchall()
     return {"campaigns": [r[0] for r in rows]}
+
+
+def compare_rates(sales_before, clicks_before, sales_after, clicks_after):
+    """Two-proportion z-test: is the change bigger than normal random variation?"""
+    if not clicks_before or not clicks_after:
+        return {"verdict": "not enough data"}
+    before = sales_before / clicks_before
+    after = sales_after / clicks_after
+    pooled = (sales_before + sales_after) / (clicks_before + clicks_after)
+    error = math.sqrt(pooled * (1 - pooled) * (1 / clicks_before + 1 / clicks_after))
+    if error == 0:
+        return {"verdict": "no clear change"}
+    p_value = math.erfc(abs(after - before) / error / math.sqrt(2))
+    if p_value >= 0.05:
+        verdict = "no clear change"
+    else:
+        verdict = "got better" if after > before else "got worse"
+    return {"p_value": round(p_value, 2), "verdict": verdict}
 
 
 def get_metrics(campaign: int, today: int = 31):
@@ -29,4 +48,7 @@ def get_metrics(campaign: int, today: int = 31):
         """, [campaign, first, last]).fetchone()
         rate = round(100 * sales / clicks, 2) if clicks else None
         result[name] = {"clicks": clicks, "sales": sales, "sales_per_100_clicks": rate}
+    before, after = result["previous_week"], result["latest_week"]
+    result["comparison"] = compare_rates(before["sales"], before["clicks"],
+                                         after["sales"], after["clicks"])
     return result
