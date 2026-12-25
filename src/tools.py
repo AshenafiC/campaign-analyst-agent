@@ -47,7 +47,7 @@ def get_metrics(campaign: int, today: int = 31):
                        AND conversion_timestamp - timestamp <= 3 * 86400)
             FROM '{DATA}'
             WHERE click = 1 AND campaign = ? AND day BETWEEN ? AND ?
-        """, [campaign, first, last]).fetchone()
+        """, [campaign, first, last]).fetchall()[0]
         rate = round(100 * sales / clicks, 2) if clicks else None
         result[name] = {"clicks": clicks, "sales": sales, "sales_per_100_clicks": rate}
     before, after = result["previous_week"], result["latest_week"]

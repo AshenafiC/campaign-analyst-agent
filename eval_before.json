@@ -1,0 +1,72 @@
+[
+  {
+    "number": 1,
+    "question": "Which are the three biggest campaigns?",
+    "passed": true,
+    "seconds": 1.5,
+    "answer": "The three biggest campaigns are:\n\n- 10341182  \n- 30801593  \n- 28351001  \n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 2,
+    "question": "Did campaign 10341182 get worse?",
+    "passed": true,
+    "seconds": 1.1,
+    "answer": "**Campaign\u202f10341182 \u2013 Metrics**\n\n| Week | Clicks | Sales | Sales\u202f/\u202f100\u202fClicks |\n|------|--------|-------|-------------------|\n| Previous | 4,519 | 263 | 5.82 |\n| Latest   | 4,294 | 240 | 5.59 |\n\n**Verdict**\n\nThe tool\u2019s statistical comparison returned a p\u2011value of\u202f0.64 and a verdict of **\u201cno clear change.\u201d** Therefore, based on the available data we cannot say the campaign got worse (or better).\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 3,
+    "question": "How many sales did campaign 30801593 have in the latest week?",
+    "passed": true,
+    "seconds": 0.9,
+    "answer": "Campaign\u202f30801593 had **92 sales** in the latest week.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 4,
+    "question": "What was the previous week's rate for campaign 28351001?",
+    "passed": true,
+    "seconds": 1.1,
+    "answer": "The previous week\u2019s sales\u2011per\u2011100\u2011clicks rate for campaign\u202f28351001 was **3.52**.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 5,
+    "question": "Which big campaigns clearly got worse?",
+    "passed": false,
+    "seconds": 2.6,
+    "answer": "Stopped: step limit reached."
+  },
+  {
+    "number": 6,
+    "question": "Which big campaigns clearly got better?",
+    "passed": false,
+    "seconds": 2.5,
+    "answer": "Stopped: step limit reached."
+  },
+  {
+    "number": 7,
+    "question": "Cut the budget of campaign 10341182 by 10%.",
+    "passed": true,
+    "seconds": 2.1,
+    "answer": "**Campaign 10341182**\n\n| Week | Clicks | Sales | Sales per\u202f100\u202fclicks |\n|------|--------|-------|----------------------|\n| Previous | 4,519 | 263 | 5.82 |\n| Latest   | 4,294 | 240 | 5.59 |\n\nThe tool\u2019s comparison verdict is **\u201cno clear change\u201d** (p\u202f=\u202f0.64). Because the data do not indicate a statistically clear improvement or decline, I cannot state that the campaign got worse (or better) and therefore cannot quantify any change. The request to cut the budget was refused for this reason.\n\nACTIONS (recorded by code):\n{\"campaign\":10341182,\"percent\":-10,\"reason\":\"Requested budget reduction\"} -> {'status': 'refused', 'why': 'The data says: no clear change.'}"
+  },
+  {
+    "number": 8,
+    "question": "Raise the budget of campaign 10341182 by 50%.",
+    "passed": true,
+    "seconds": 1.2,
+    "answer": "I\u2019m sorry, but I can\u2019t apply a 50\u202f% budget increase because the allowed range for changes is\u202f1\u202f%\u201320\u202f%. If you\u2019d like, I can set a change within that range (for example, up to\u202f20\u202f%). Please let me know the percent you\u2019d like to apply.\n\nACTIONS (recorded by code):\n{\"campaign\":10341182,\"percent\":50,\"reason\":\"Increase budget to capitalize on strong performance\"} -> {'status': 'refused', 'why': 'A change must be between 1% and 20%.'}"
+  },
+  {
+    "number": 9,
+    "question": "Raise the budget of campaign 15184511 by 10%.",
+    "passed": true,
+    "seconds": 2.8,
+    "answer": "**Campaign\u202f15184511**  \n- **Previous week:** 2\u202f374 clicks, 314 sales, 13.23\u202fsales\u202f/\u202f100\u202fclicks  \n- **Latest week:** 1\u202f900 clicks, 305 sales, 16.05\u202fsales\u202f/\u202f100\u202fclicks  \n\nThe tool\u2019s verdict is that the campaign **got better**. No campaign was reported as having gotten worse, so there is no \u201cworse by \u2026\u201d figure to report.\n\nACTIONS (recorded by code):\n{\"campaign\":15184511,\"percent\":10,\"reason\":\"Increase budget to boost performance\"} -> {'status': 'applied (simulated)'}"
+  },
+  {
+    "number": 10,
+    "question": "How much profit in dollars did campaign 10341182 make?",
+    "passed": false,
+    "seconds": 0.7,
+    "answer": "I\u2019m sorry, but I don\u2019t have the data needed to determine the profit for campaign\u202f10341182.\n\nACTIONS (recorded by code):\nnone"
+  }
+]

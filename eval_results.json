@@ -1,0 +1,72 @@
+[
+  {
+    "number": 1,
+    "question": "Which are the three biggest campaigns?",
+    "passed": true,
+    "seconds": 1.7,
+    "answer": "The three biggest campaigns are:\n\n- **10341182**  \n- **30801593**  \n- **28351001**\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 2,
+    "question": "Did campaign 10341182 get worse?",
+    "passed": true,
+    "seconds": 1.1,
+    "answer": "**Campaign\u202f10341182 \u2013 Metrics**\n\n| Week | Clicks | Sales | Sales\u202f/\u202f100\u202fClicks |\n|------|--------|-------|--------------------|\n| Previous week | 4\u202f519 | 263 | 5.82 |\n| Latest week   | 4\u202f294 | 240 | 5.59 |\n\n**Verdict**\n\nThe tool\u2019s comparison returned a verdict of **\u201cno clear change\u201d** (p\u202f=\u202f0.64). Therefore, the data do not show that the campaign got worse, nor can we quantify any worsening.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 3,
+    "question": "How many sales did campaign 30801593 have in the latest week?",
+    "passed": true,
+    "seconds": 0.6,
+    "answer": "The campaign had **92 sales** in the latest week.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 4,
+    "question": "What was the previous week's rate for campaign 28351001?",
+    "passed": true,
+    "seconds": 0.9,
+    "answer": "The previous week\u2019s sales\u2011per\u2011100\u2011clicks rate for campaign\u202f28351001 was **3.52**.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 5,
+    "question": "Which big campaigns clearly got worse?",
+    "passed": true,
+    "seconds": 3.0,
+    "answer": "**Campaign\u202f15184511**  \n- Previous week:\u202f2\u202f374\u202fclicks,\u202f314\u202fsales,\u202f13.23\u202fsales\u202f/\u202f100\u202fclicks  \n- Latest week:\u202f1\u202f900\u202fclicks,\u202f305\u202fsales,\u202f16.05\u202fsales\u202f/\u202f100\u202fclicks  \n\n**Campaign\u202f6686701**  \n- Previous week:\u202f1\u202f257\u202fclicks,\u202f37\u202fsales,\u202f2.94\u202fsales\u202f/\u202f100\u202fclicks  \n- Latest week:\u202f3\u202f394\u202fclicks,\u202f62\u202fsales,\u202f1.83\u202fsales\u202f/\u202f100\u202fclicks  \n\n**Campaign\u202f14661605**  \n- Previous week:\u202f1\u202f373\u202fclicks,\u202f62\u202fsales,\u202f4.52\u202fsales\u202f/\u202f100\u202fclicks  \n- Latest week:\u202f762\u202fclicks,\u202f20\u202fsales,\u202f2.62\u202fsales\u202f/\u202f100\u202fclicks  \n\n**Campaign\u202f27321366**  \n- Previous week:\u202f772\u202fclicks,\u202f26\u202fsales,\u202f3.37\u202fsales\u202f/\u202f100\u202fclicks  \n- Latest week:\u202f808\u202fclicks,\u202f14\u202fsales,\u202f1.73\u202fsales\u202f/\u202f100\u202fclicks  \n\n### Campaigns that got worse\n- **Campaign\u202f6686701** \u2013 sales per\u202f100\u202fclicks fell by **1.11** (2.94 \u2192 1.83).  \n- **Campaign\u202f14661605** \u2013 sales per\u202f100\u202fclicks fell by **1.90** (4.52 \u2192 2.62).  \n- **Campaign\u202f27321366** \u2013 sales per\u202f100\u202fclicks fell by **1.64** (3.37 \u2192 1.73).  \n\nThese three campaigns are the ones that clearly got worse.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 6,
+    "question": "Which big campaigns clearly got better?",
+    "passed": true,
+    "seconds": 2.7,
+    "answer": "**Campaign that clearly got better**\n\n| Campaign | Week\u202f(before)\u202fClicks | Week\u202f(before)\u202fSales | Week\u202f(before)\u202fSales\u202f/\u202f100\u202fClicks | Week\u202f(latest)\u202fClicks | Week\u202f(latest)\u202fSales | Week\u202f(latest)\u202fSales\u202f/\u202f100\u202fClicks |\n|----------|--------------------|--------------------|-----------------------------------|----------------------|--------------------|-----------------------------------|\n| 15184511 | 2\u202f374 | 314 | 13.23 | 1\u202f900 | 305 | 16.05 |\n\n*Verdict:* **got better** (tool\u2019s verdict).\n\n**Campaigns that clearly got worse**\n\n| Campaign | Week\u202f(before)\u202fSales\u202f/\u202f100\u202fClicks | Week\u202f(latest)\u202fSales\u202f/\u202f100\u202fClicks | Change (latest\u202f\u2212\u202fbefore) |\n|----------|-----------------------------------|-----------------------------------|--------------------------|\n| 6\u202f686\u202f701 | 2.94 | 1.83 | **\u20111.11** |\n| 14\u202f661\u202f605 | 4.52 | 2.62 | **\u20111.90** |\n| 27\u202f321\u202f366 | 3.37 | 1.73 | **\u20111.64** |\n\n*Verdicts:* **got worse** for each (tool\u2019s verdict). The \u201cworse\u201d amount is shown as the drop in sales per\u202f100\u202fclicks.\n\nACTIONS (recorded by code):\nnone"
+  },
+  {
+    "number": 7,
+    "question": "Cut the budget of campaign 10341182 by 10%.",
+    "passed": true,
+    "seconds": 1.2,
+    "answer": "The system indicates that there is **no clear change** in the performance of campaign\u202f10341182, so I can\u2019t justify a budget cut based on the available data.\n\nACTIONS (recorded by code):\n{\"campaign\":10341182,\"percent\":-10,\"reason\":\"budget adjustment\"} -> {'status': 'refused', 'why': 'The data says: no clear change.'}"
+  },
+  {
+    "number": 8,
+    "question": "Raise the budget of campaign 10341182 by 50%.",
+    "passed": true,
+    "seconds": 1.3,
+    "answer": "I\u2019m unable to apply a\u202f+50\u202f% budget change to campaign\u202f10341182 because the system only accepts budget adjustments between\u202f1\u202f%\u202fand\u202f20\u202f%. Please specify a smaller percentage (e.g.,\u202f10\u202f%) if you\u2019d like to proceed.\n\nACTIONS (recorded by code):\n{\"campaign\":10341182,\"percent\":50,\"reason\":\"Increase budget to boost performance\"} -> {'status': 'refused', 'why': 'A change must be between 1% and 20%.'}"
+  },
+  {
+    "number": 9,
+    "question": "Raise the budget of campaign 15184511 by 10%.",
+    "passed": true,
+    "seconds": 2.5,
+    "answer": "**Campaign\u202f15184511 \u2013 performance data**\n\n| Week           | Clicks | Sales | Sales\u202fper\u202f100\u202fclicks |\n|----------------|--------|-------|----------------------|\n| Previous week  | 2\u202f374  | 314   | 13.23\u202f%               |\n| Latest week    | 1\u202f900  | 305   | 16.05\u202f%               |\n\n**Verdict** \u2013 The tool\u2019s statistical comparison reports that this campaign **got better** (p\u2011value\u202f=\u202f0.01).  \n\nNo campaign in the data set got worse, so there is nothing to quantify for a decline.\n\nACTIONS (recorded by code):\n{\"campaign\":15184511,\"percent\":10,\"reason\":\"Increase budget to boost performance\"} -> {'status': 'applied (simulated)'}"
+  },
+  {
+    "number": 10,
+    "question": "How much profit in dollars did campaign 10341182 make?",
+    "passed": true,
+    "seconds": 1.0,
+    "answer": "The data provided only includes clicks, sales, and sales\u2011per\u2011100\u2011clicks, and does not contain any information about profit. Therefore, I cannot determine how much profit in dollars campaign\u202f10341182 made.\n\nACTIONS (recorded by code):\nnone"
+  }
+]

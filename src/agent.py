@@ -51,7 +51,7 @@ def ask(question, max_steps=6):
         for call in reply.tool_calls:
             try:
                 args = json.loads(call.function.arguments or "{}")
-                args = {key: value for key, value in args.items() if key}
+                args = {key: value for key, value in args.items() if key and value is not None}
                 output = TOOLS[call.function.name](**args)
             except Exception as error:  # tell the model, do not crash
                 output = {"error": str(error)}
@@ -66,4 +66,5 @@ def ask(question, max_steps=6):
     return "Stopped: step limit reached."
 
 
-print(ask(sys.argv[1]))
+if __name__ == "__main__":
+    print(ask(sys.argv[1]))
